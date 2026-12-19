@@ -8,7 +8,9 @@ A plugin for IntelliJ Platform IDEs that filters GitHub pull request files by th
 
 ## Installation
 
-The plugin supports IntelliJ IDEA 2026.3.1 and other IntelliJ Platform IDEs on builds `263.8311` through `263.*` with the bundled GitHub plugin.
+### JetBrains Marketplace
+
+Install [Review Filter](https://plugins.jetbrains.com/plugin/37521-review-filter) from JetBrains Marketplace or search for **Review Filter** under **Settings → Plugins → Marketplace** in your IDE.
 
 ### Build
 
