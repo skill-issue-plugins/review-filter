@@ -1,0 +1,16 @@
+<idea-plugin>
+    <id>io.github.shegare.review-filter</id>
+    <name>review-filter</name>
+    <vendor>shegare</vendor>
+    <version>0.1.0</version>
+    <idea-version since-build="263.8311" until-build="263.*"/>
+    <description>Filter files in GitHub pull requests by their Viewed status.</description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.platform.vcs</depends>
+    <depends>org.jetbrains.plugins.github</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <postStartupActivity implementation="io.github.shegare.reviewfilter.FilterStartup"/>
+    </extensions>
+</idea-plugin>
