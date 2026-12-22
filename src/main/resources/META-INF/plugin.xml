@@ -1,6 +1,6 @@
 <idea-plugin>
     <id>io.github.shegare.review-filter</id>
-    <name>review-filter</name>
+    <name>Review Filter</name>
     <vendor>shegare</vendor>
     <version>0.1.0</version>
     <idea-version since-build="263.8311" until-build="263.*"/>
